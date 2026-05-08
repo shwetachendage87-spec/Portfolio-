@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Shweta Chendage, a Mechanical Engineering student focused on design, coding, AI, and practical engineering projects." />
+  <title>Shweta Chendage | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="loading">
+  <div class="loader" aria-label="Loading portfolio">
+    <div class="loader-mark">
+      <span>S</span>
+      <span>C</span>
+    </div>
+    <div class="loader-line"></div>
+  </div>
+
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#hero" class="nav-logo" data-magnetic aria-label="Shweta Chendage home">
+        <span>SC</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-controls="navLinks" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <aside class="floating-socials" aria-label="Social links">
+    <a href="https://www.linkedin.com/in/shweta-chendage-b25797407?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" aria-label="LinkedIn profile" data-magnetic>
+      <i class="fa-brands fa-linkedin-in"></i>
+    </a>
+    <a href="mailto:shwetachendage87@gmail.com" aria-label="Email Shweta" data-magnetic>
+      <i class="fa-solid fa-envelope"></i>
+    </a>
+    <a href="tel:+917218510244" aria-label="Call Shweta" data-magnetic>
+      <i class="fa-solid fa-phone"></i>
+    </a>
+  </aside>
+
+  <main id="main">
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal-left">
+          <p class="eyebrow"><span></span> Available for Opportunities</p>
+          <h1>Shweta <span>Chendage</span></h1>
+          <p class="hero-role">Mechanical Engineering Student</p>
+          <p class="typing-line" aria-label="Portfolio focus">
+            <span class="typing-prefix">I build with</span>
+            <span id="typingText"></span>
+            <span class="typing-caret" aria-hidden="true"></span>
+          </p>
+          <p class="hero-copy">
+            Turning concepts into machines, interfaces, and practical systems with precision, curiosity, and creative problem-solving.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects" data-magnetic>
+              <i class="fa-solid fa-code-branch"></i>
+              View Projects
+            </a>
+            <a class="btn btn-ghost" href="#contact" data-magnetic>
+              <i class="fa-solid fa-paper-plane"></i>
+              Contact Me
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-right" data-tilt>
+          <div class="profile-frame">
+            <img src="IMG-20260505-WA0016.jpg.jpeg" alt="Portrait of Shweta Chendage" class="profile-img" loading="eager" decoding="async" />
+          </div>
+          <div class="profile-card card-one">
+            <span>MIT AOE</span>
+            <strong>Mechanical</strong>
+          </div>
+          <div class="profile-card card-two">
+            <span>Focus</span>
+            <strong>CAD + AI</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="section-copy reveal-left">
+          <p class="section-kicker">Who I Am</p>
+          <h2>About <span>Me</span></h2>
+          <div class="rich-text">
+            <p>I am <strong>Shweta Chendage</strong>, a First Year Engineering student at <strong>MIT Academy of Engineering, Alandi, Pune</strong>, pursuing Mechanical Engineering. I am passionate about designing mechanical systems, understanding how machines work, and solving real-world engineering challenges. My interests lie in CAD design, thermodynamics, and manufacturing technologies.</p>
+            <p>I continuously work on improving my technical, analytical, and problem-solving skills, while exploring modern tools and innovations shaping the future of mechanical engineering.</p>
+            <p>I believe in consistency, hands-on learning, and practical application of knowledge to build impactful engineering solutions.</p>
+          </div>
+        </div>
+
+        <div class="goal-panel glass-card reveal-right">
+          <div class="panel-icon">
+            <i class="fa-solid fa-bullseye"></i>
+          </div>
+          <h3>Career Goal</h3>
+          <p>To become a proficient Mechanical Engineer capable of designing efficient and innovative systems. I aim to contribute to real-world engineering solutions, continuously learn new technologies, and grow into a professional who creates sustainable and impactful designs.</p>
+        </div>
+      </div>
+
+      <div class="container stats-grid">
+        <article class="stat-card reveal" data-counter="0">
+          <span class="stat-value text-stat">ME</span>
+          <p>Branch at MIT AOE</p>
+        </article>
+        <article class="stat-card reveal" data-counter="5">
+          <span class="stat-value"><span class="counter">0</span>+</span>
+          <p>Projects Built</p>
+        </article>
+        <article class="stat-card reveal" data-counter="6">
+          <span class="stat-value"><span class="counter">0</span>+</span>
+          <p>Certifications</p>
+        </article>
+        <article class="stat-card reveal" data-counter="84.8">
+          <span class="stat-value"><span class="counter">0</span>%</span>
+          <p>10th Score</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="container section-heading reveal">
+        <p class="section-kicker">What I Know</p>
+        <h2>Technical <span>Skills</span></h2>
+        <p>Core tools and strengths I use to learn fast, build carefully, and solve practical problems.</p>
+      </div>
+
+      <div class="container skills-grid">
+        <article class="skill-card reveal" data-tilt>
+          <div class="skill-head">
+            <i class="fa-solid fa-terminal"></i>
+            <h3>Programming</h3>
+          </div>
+          <div class="skill-meter" data-level="82">
+            <span>Programming Fundamentals</span>
+            <div><em></em></div>
+          </div>
+          <div class="tag-cloud">
+            <span>Python</span>
+            <span>C</span>
+            <span>Java</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Data Structures</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal" data-tilt>
+          <div class="skill-head">
+            <i class="fa-solid fa-toolbox"></i>
+            <h3>Tools & Technologies</h3>
+          </div>
+          <div class="skill-meter" data-level="76">
+            <span>Tool Confidence</span>
+            <div><em></em></div>
+          </div>
+          <div class="tag-cloud">
+            <span>VS Code</span>
+            <span>Git & GitHub</span>
+            <span>MySQL</span>
+            <span>Linux</span>
+            <span>MS Excel</span>
+            <span>Canva</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal" data-tilt>
+          <div class="skill-head">
+            <i class="fa-solid fa-brain"></i>
+            <h3>Soft Skills</h3>
+          </div>
+          <div class="skill-meter" data-level="88">
+            <span>Collaboration Readiness</span>
+            <div><em></em></div>
+          </div>
+          <div class="tag-cloud">
+            <span>Problem-Solving</span>
+            <span>Logical Thinking</span>
+            <span>Time Management</span>
+            <span>Quick Learner</span>
+            <span>Communication</span>
+            <span>Team Collaboration</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container section-heading reveal">
+        <p class="section-kicker">What I Have Built</p>
+        <h2>Featured <span>Projects</span></h2>
+        <p>Selected academic and self-built projects across software, web, and electronics.</p>
+      </div>
+
+      <div class="container filter-bar reveal" role="list" aria-label="Project filters">
+        <button class="filter-btn active" type="button" data-filter="all">All</button>
+        <button class="filter-btn" type="button" data-filter="software">Software</button>
+        <button class="filter-btn" type="button" data-filter="web">Web</button>
+        <button class="filter-btn" type="button" data-filter="hardware">Hardware</button>
+      </div>
+
+      <div class="container projects-grid">
+        <article class="project-card reveal" data-category="software" data-tilt>
+          <div class="project-top">
+            <i class="fa-solid fa-database"></i>
+            <span>Java + MySQL</span>
+          </div>
+          <h3>Student Management System</h3>
+          <p>Developed a system to manage student records including adding, updating, and deleting data. Implemented efficient data handling with relational database design.</p>
+          <div class="project-actions">
+            <a href="#" class="mini-btn coming-soon"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+            <a href="#" class="mini-btn coming-soon"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="software" data-tilt>
+          <div class="project-top">
+            <i class="fa-solid fa-list-check"></i>
+            <span>Python</span>
+          </div>
+          <h3>To-Do List Application</h3>
+          <p>Built a task management app to track daily activities. Users can add, delete, and mark tasks as completed, boosting personal productivity.</p>
+          <div class="project-actions">
+            <a href="#" class="mini-btn coming-soon"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+            <a href="#" class="mini-btn coming-soon"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="web" data-tilt>
+          <div class="project-top">
+            <i class="fa-solid fa-globe"></i>
+            <span>HTML + CSS + JS</span>
+          </div>
+          <h3>Personal Portfolio Website</h3>
+          <p>Designed and developed a responsive personal portfolio to showcase skills, projects, and achievements in a clean, modern layout.</p>
+          <div class="project-actions">
+            <a href="#hero" class="mini-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+            <a href="#" class="mini-btn coming-soon"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="software" data-tilt>
+          <div class="project-top">
+            <i class="fa-solid fa-calculator"></i>
+            <span>Java / Python</span>
+          </div>
+          <h3>Basic Calculator App</h3>
+          <p>Created a calculator application that performs basic arithmetic operations with a clean and user-friendly interface built from scratch.</p>
+          <div class="project-actions">
+            <a href="#" class="mini-btn coming-soon"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+            <a href="#" class="mini-btn coming-soon"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="hardware" data-tilt>
+          <div class="project-top">
+            <i class="fa-solid fa-microchip"></i>
+            <span>Electronics</span>
+          </div>
+          <h3>Water Level Detector</h3>
+          <p>Designed a basic water level detection system using ICs to monitor water levels and indicate status. A focused electronics hardware project.</p>
+          <div class="project-actions">
+            <a href="#" class="mini-btn coming-soon"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+            <a href="#" class="mini-btn coming-soon"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="hardware" data-tilt>
+          <div class="project-top">
+            <i class="fa-solid fa-lightbulb"></i>
+            <span>In Progress</span>
+          </div>
+          <h3>More Coming Soon</h3>
+          <p>Currently working on new projects exploring CAD design, thermodynamics, and manufacturing technologies. Stay tuned.</p>
+          <div class="project-actions">
+            <a href="#contact" class="mini-btn"><i class="fa-solid fa-paper-plane"></i> Discuss</a>
+            <a href="#" class="mini-btn coming-soon"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="education">
+      <div class="container section-heading reveal">
+        <p class="section-kicker">My Background</p>
+        <h2>Education <span>Timeline</span></h2>
+        <p>A focused academic path shaped by engineering fundamentals, practical curiosity, and steady learning.</p>
+      </div>
+
+      <div class="container timeline">
+        <article class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span>2024 - Present</span>
+            <h3>MIT Academy of Engineering, Alandi, Pune</h3>
+            <p>Bachelor of Engineering - Mechanical</p>
+            <strong>B.E. Mechanical Dept.</strong>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span>Higher Secondary Certificate</span>
+            <h3>Higher Secondary School</h3>
+            <p>12th - Higher Secondary Certificate</p>
+            <strong>80.50% Score</strong>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span>Secondary School Certificate</span>
+            <h3>Secondary School</h3>
+            <p>10th - Secondary School Certificate</p>
+            <strong>84.80% Score</strong>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="certificates">
+      <div class="container section-heading reveal">
+        <p class="section-kicker">Proof of Learning</p>
+        <h2>Certificates <span>& Learning</span></h2>
+        <p>Certifications and learning milestones that support Shweta's technical foundation.</p>
+      </div>
+
+      <div class="container certificates-grid">
+        <article class="certificate-card reveal" data-tilt>
+          <i class="fa-solid fa-robot"></i>
+          <h3>AI Course Bundle</h3>
+          <p>Claude 101, AI Fluency & Framework, AI for Students, AI for Nonprofits - all completed.</p>
+        </article>
+        <article class="certificate-card reveal" data-tilt>
+          <i class="fa-brands fa-ibm"></i>
+          <h3>IBM SkillsBuild AI Certifications</h3>
+          <p>Earned industry-recognised AI certifications through IBM's SkillsBuild platform.</p>
+        </article>
+        <article class="certificate-card reveal" data-tilt>
+          <i class="fa-brands fa-python"></i>
+          <h3>Python Essentials 1 & 2</h3>
+          <p>Completed both Python Essentials certifications, strengthening core programming fundamentals.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="achievements">
+      <div class="container section-heading reveal">
+        <p class="section-kicker">Milestones</p>
+        <h2>Achievements <span>& Interests</span></h2>
+        <p>Academic progress, project momentum, and interests that show initiative beyond coursework.</p>
+      </div>
+
+      <div class="container achievements-grid">
+        <article class="achievement-card reveal">
+          <i class="fa-solid fa-code"></i>
+          <h3>Projects Deployed</h3>
+          <p>Built and deployed beginner-level coding projects across multiple tech stacks and domains.</p>
+        </article>
+        <article class="achievement-card reveal">
+          <i class="fa-solid fa-star"></i>
+          <h3>84.80% in 10th</h3>
+          <p>Achieved strong academic performance in Secondary School Certificate examinations.</p>
+        </article>
+        <article class="achievement-card reveal">
+          <i class="fa-solid fa-laptop-code"></i>
+          <h3>Continuous Learning</h3>
+          <p>Actively learning programming, development tools, and AI to stay future-ready and industry-relevant.</p>
+        </article>
+      </div>
+
+      <div class="container interests-grid" id="interests">
+        <span class="interest-chip reveal"><i class="fa-solid fa-code"></i> Coding</span>
+        <span class="interest-chip reveal"><i class="fa-solid fa-film"></i> Video Editing</span>
+        <span class="interest-chip reveal"><i class="fa-solid fa-brain"></i> AI & Emerging Tech</span>
+        <span class="interest-chip reveal"><i class="fa-solid fa-bolt"></i> Self-Growth</span>
+        <span class="interest-chip reveal"><i class="fa-solid fa-person-running"></i> Kabaddi & Football</span>
+        <span class="interest-chip reveal"><i class="fa-solid fa-chess"></i> Chess & Cricket</span>
+        <span class="interest-chip reveal"><i class="fa-solid fa-palette"></i> Drawing & Dancing</span>
+        <span class="interest-chip reveal"><i class="fa-solid fa-language"></i> Learning Japanese</span>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="section-copy reveal-left">
+          <p class="section-kicker">Get In Touch</p>
+          <h2>Contact <span>Me</span></h2>
+          <p class="contact-intro">I am always open to discussing new projects, collaboration opportunities, or a friendly conversation about tech. Feel free to reach out anytime.</p>
+
+          <div class="contact-list">
+            <a href="mailto:shwetachendage87@gmail.com" data-magnetic>
+              <i class="fa-solid fa-envelope"></i>
+              <span>shwetachendage87@gmail.com</span>
+            </a>
+            <a href="tel:+917218510244" data-magnetic>
+              <i class="fa-solid fa-phone"></i>
+              <span>+91 7218510244</span>
+            </a>
+            <a href="https://www.linkedin.com/in/shweta-chendage-b25797407?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" data-magnetic>
+              <i class="fa-brands fa-linkedin"></i>
+              <span>linkedin.com/in/shweta-chendage</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form glass-card reveal-right" id="contactForm">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="your@email.com" autocomplete="email" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your idea" required></textarea>
+
+          <button class="btn btn-primary" type="submit" data-magnetic>
+            <i class="fa-solid fa-paper-plane"></i>
+            Send Message
+          </button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" data-magnetic>
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#hero" class="footer-logo">SC</a>
+      <p>Designed & Built by <span>Shweta Chendage</span> | 2025</p>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/shweta-chendage-b25797407?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:shwetachendage87@gmail.com" aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
